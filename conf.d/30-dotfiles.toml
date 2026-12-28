@@ -110,11 +110,3 @@ mode = "symlink"
 [dotfiles."~/.pi/agent/AGENTS.md"]
 source = "../dotfiles/home/dot-config/agents/AGENTS.md"
 mode = "symlink"
-
-[dotfiles."~/bin/aws-pass-add"]
-source = "../dotfiles/home/bin/aws-pass-add.ts"
-mode = "symlink"
-
-[dotfiles."~/bin/aws-pass-credential"]
-source = "../dotfiles/home/bin/aws-pass-credential.ts"
-mode = "symlink"
