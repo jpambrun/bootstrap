@@ -1,6 +1,9 @@
 # System packages managed via `mise bootstrap packages`
-# Cross-platform CLI tools (gh, glab, terraform, awscli, node, nats-server, etc.)
+# Cross-platform CLI tools (gh, glab, terraform, awscli, node, jj, kubectl, etc.)
 # live in 20-tools.toml so macOS and Linux stay identical without needing Homebrew on Linux.
+
+[bootstrap.brew.taps]
+"anomalyco/tap" = "https://github.com/anomalyco/homebrew-tap.git"
 
 [bootstrap.packages]
 # macOS-only system packages & native daemons/libraries
@@ -12,5 +15,15 @@
 "brew:pass" = { version = "latest", os = "macos" }
 "brew:pinentry-mac" = { version = "latest", os = "macos" }
 
-# macOS desktop apps (Homebrew casks)
+# macOS desktop apps & plugins (Homebrew casks)
+"brew-cask:anomalyco/tap/hex" = { version = "latest", os = "macos" }
+"brew-cask:anomalyco/tap/spaceman" = { version = "latest", os = "macos" }
+"brew-cask:chatgpt" = { version = "latest", os = "macos" }
 "brew-cask:codex-app" = { version = "latest", os = "macos" }
+"brew-cask:gitbutler" = { version = "latest", os = "macos" }
+"brew-cask:google-chrome" = { version = "latest", os = "macos" }
+"brew-cask:opencode-desktop" = { version = "latest", os = "macos" }
+"brew-cask:rio" = { version = "latest", os = "macos" }
+"brew-cask:session-manager-plugin" = { version = "latest", os = "macos" }
+"brew-cask:t3-code" = { version = "latest", os = "macos" }
+"brew-cask:vorssaint" = { version = "latest", os = "macos" }
