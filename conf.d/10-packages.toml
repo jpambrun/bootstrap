@@ -1,9 +1,6 @@
-# System packages managed via `mise bootstrap packages` (migrated from ~/.homebrew/Brewfile)
-# Cross-platform CLI tools (gh, glab, terraform, awscli, node, nats-server, mcfly, etc.)
+# System packages managed via `mise bootstrap packages`
+# Cross-platform CLI tools (gh, glab, terraform, awscli, node, nats-server, etc.)
 # live in 20-tools.toml so macOS and Linux stay identical without needing Homebrew on Linux.
-
-[bootstrap.brew.taps]
-"nikitabobko/tap" = "https://github.com/nikitabobko/homebrew-tap.git"
 
 [bootstrap.packages]
 # macOS-only system packages & native daemons/libraries
@@ -14,14 +11,6 @@
 "brew:mcfly" = { version = "latest", os = "macos" }
 "brew:pass" = { version = "latest", os = "macos" }
 "brew:pinentry-mac" = { version = "latest", os = "macos" }
-"brew:postgresql@17" = { version = "latest", os = "macos" }
 
 # macOS desktop apps (Homebrew casks)
-"brew-cask:nikitabobko/tap/aerospace" = { version = "latest", os = "macos" }
-"brew-cask:bitwarden" = { version = "latest", os = "macos" }
 "brew-cask:codex-app" = { version = "latest", os = "macos" }
-"brew-cask:fluidvoice" = { version = "latest", os = "macos" }
-"brew-cask:ghostty" = { version = "latest", os = "macos" }
-"brew-cask:handy" = { version = "latest", os = "macos" }
-"brew-cask:linearmouse" = { version = "latest", os = "macos" }
-"brew-cask:loop" = { version = "latest", os = "macos" }
