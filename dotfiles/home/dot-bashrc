@@ -4,9 +4,16 @@
 
 export FNM_DIR="$HOME/.local/share/fnm"
 export PATH="$FNM_DIR/aliases/default/bin:$HOME/bin:$HOME/.bun/bin:$HOME/.local/bin:$HOME/.npm-global/bin:$PATH"
+if [[ -d "$HOME/.local/share/mise/shims" ]]; then
+    export PATH="$HOME/.local/share/mise/shims:$PATH"
+fi
 
 # The remaining setup is only for interactive shells.
 [[ $- != *i* ]] && return
+
+if command -v mise >/dev/null 2>&1; then
+    eval "$(mise activate bash)"
+fi
 
 export ATLASSIAN_CLI_KEYRING_BACKEND=pass
 

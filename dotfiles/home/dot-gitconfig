@@ -54,10 +54,10 @@
     difftool = true
 [credential "https://github.com"]
         helper =
-        helper = !gh auth git-credential
+        helper = !PATH="$HOME/.local/share/mise/shims:$PATH" gh auth git-credential
 [credential "https://gist.github.com"]
         helper =
-        helper = !gh auth git-credential
+        helper = !PATH="$HOME/.local/share/mise/shims:$PATH" gh auth git-credential
 [column]
 	ui = auto
 [branch]
@@ -73,6 +73,6 @@
 	verbose = true
 [credential "https://gitlab.com"]
 	helper = 
-	helper = !glab auth git-credential
+	helper = !PATH="$HOME/.local/share/mise/shims:$PATH" glab auth git-credential
 [blame]
 	ignoreRevsFile = .git-blame-ignore-revs

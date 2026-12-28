@@ -12,6 +12,10 @@ path=(
     $path
 )
 
+if command -v mise >/dev/null 2>&1; then
+    eval "$(mise activate zsh)"
+fi
+
 export ATLASSIAN_CLI_KEYRING_BACKEND=pass
 export COLORTERM=truecolor
 export AWS_PAGER=""
@@ -119,10 +123,10 @@ if command -v delta >/dev/null 2>&1; then
 fi
 
 # Bash-style completion for xc, if present.
-if [[ -x "$HOME/bin/xc" ]]; then
+if command -v xc >/dev/null 2>&1; then
     autoload -Uz bashcompinit
     bashcompinit
-    complete -C "$HOME/bin/xc" xc
+    complete -C "$(command -v xc)" xc
 fi
 
 if command -v just >/dev/null 2>&1; then

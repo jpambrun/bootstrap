@@ -18,11 +18,13 @@ tilesize = 25
 "AppleMiniaturizeOnDoubleClick" = false
 "com.apple.swipescrolldirection" = false
 
-[bootstrap.settings.macos.defaults."com.apple.universalaccess"]
-cursorIsCustomized = true
-mouseDriverCursorSize = 1.77235746383667
-cursorFill = { red = 1.0, green = 0.298953, blue = 0.0, alpha = 1.0 }
-cursorOutline = { red = 1.0, green = 1.0, blue = 1.0, alpha = 1.0 }
+# Note: com.apple.universalaccess is TCC-protected on macOS and fails unless the
+# running terminal has Full Disk Access. Uncomment if running with FDA enabled:
+# [bootstrap.settings.macos.defaults."com.apple.universalaccess"]
+# cursorIsCustomized = true
+# mouseDriverCursorSize = 1.77235746383667
+# cursorFill = { red = 1.0, green = 0.298953, blue = 0.0, alpha = 1.0 }
+# cursorOutline = { red = 1.0, green = 1.0, blue = 1.0, alpha = 1.0 }
 
 [bootstrap.settings.macos.defaults."org.gpgtools.pinentry-mac"]
 UseKeychain = false
