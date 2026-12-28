@@ -10,6 +10,7 @@
 "brew:bash" = { version = "latest", os = "macos" }
 "brew:btop" = { version = "latest", os = "macos" }
 "brew:docker-buildx" = { version = "latest", os = "macos" }
+"brew:gdcm" = { version = "latest", os = "macos" }
 "brew:git" = { version = "latest", os = "macos" }
 "brew:gnupg" = { version = "latest", os = "macos" }
 "brew:mcfly" = { version = "latest", os = "macos" }
