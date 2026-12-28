@@ -1,0 +1,7 @@
+[settings]
+dotfiles.root = "~/.config/mise/dotfiles"
+
+[bootstrap.mise_shell_activate]
+zsh = true
+zprofile = "shims"
+bash = true

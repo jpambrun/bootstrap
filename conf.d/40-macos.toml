@@ -1,0 +1,54 @@
+# macOS system defaults & Command Line Tools (migrated from bin/run_onchange_after_macos-defaults.sh)
+
+[bootstrap.macos]
+command_line_tools = true
+
+[bootstrap.settings.macos.keyboard]
+press_and_hold = false
+initial_key_repeat = 15
+key_repeat = 2
+
+[bootstrap.settings.macos.dock]
+autohide = true
+tilesize = 25
+
+[bootstrap.settings.macos.defaults."NSGlobalDomain"]
+"com.apple.mouse.scaling" = 0.875
+"AppleInterfaceStyleSwitchesAutomatically" = true
+"AppleMiniaturizeOnDoubleClick" = false
+"com.apple.swipescrolldirection" = false
+
+[bootstrap.settings.macos.defaults."com.apple.universalaccess"]
+cursorIsCustomized = true
+mouseDriverCursorSize = 1.77235746383667
+cursorFill = { red = 1.0, green = 0.298953, blue = 0.0, alpha = 1.0 }
+cursorOutline = { red = 1.0, green = 1.0, blue = 1.0, alpha = 1.0 }
+
+[bootstrap.settings.macos.defaults."org.gpgtools.pinentry-mac"]
+UseKeychain = false
+
+[bootstrap.settings.macos.defaults."org.gpgtools.common"]
+UseKeychain = false
+
+[bootstrap.settings.macos.defaults."com.apple.dock"]
+wvous-br-corner = 14
+workspaces-swoosh-animation-off = true
+
+[bootstrap.settings.macos.defaults."com.apple.screencapture"]
+target = "clipboard"
+
+[bootstrap.settings.macos.defaults."com.apple.finder"]
+ShowExternalHardDrivesOnDesktop = true
+ShowRemovableMediaOnDesktop = true
+ShowHardDrivesOnDesktop = false
+FXPreferredGroupBy = "Date Modified"
+FXArrangeGroupViewBy = "Name"
+
+[bootstrap.settings.macos.defaults."com.apple.WindowManager"]
+EnableStandardClickToShowDesktop = false
+EnableTiledWindowMargins = false
+GloballyEnabled = false
+HideDesktop = true
+StageManagerHideWidgets = true
+StandardHideDesktopIcons = true
+StandardHideWidgets = true

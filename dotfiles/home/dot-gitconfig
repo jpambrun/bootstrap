@@ -1,0 +1,78 @@
+[user]
+  email = jf.pambrun@gmail.com
+  name = JF Pambrun
+
+[core]
+  editor = helix
+  hooksPath = ~/.config/git/hooks
+  #pager = delta --light --line-numbers
+
+[interactive]
+  diffFilter = delta --color-only
+
+[delta]
+  theme = 'gruvbox-light'
+  dark = false
+
+[merge]
+  tool = meld
+	conflictstyle = zdiff3
+
+[color]
+  status = auto
+  branch = auto
+  diff = auto
+  interactive = auto
+
+[alias]
+  st = status
+  ci = commit -v
+  br = branch
+  co = checkout
+  df = diff
+  lg  = log --color --graph --pretty=format:'%C(auto)%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr)%C(bold blue)<%an>%Creset' --abbrev-commit
+  b = for-each-ref --sort=committerdate refs/heads/ --format='%(HEAD) %(color:yellow)%(refname:short)%(color:reset) - %(color:red)%(objectname:short)%(color:reset) - %(contents:subject) - %(authorname) (%(color:green)%(committerdate:relative)%(color:reset))'
+	ignore = update-index --skip-worktree
+	unignore = update-index --no-skip-worktree
+	ignored = !git ls-files -v | grep \"^S\"
+  dlog = -c diff.external=difft log -p --ext-diff
+  dshow = -c diff.external=difft show --ext-diff
+  ddiff = -c diff.external=difft diff
+
+[push]
+	default = simple
+	autoSetupRemote = true
+[credential]
+	helper = store
+[diff "image"]
+	command = ~/bin/git-imgdiff
+
+[url "https://github.com/"]
+    insteadOf = "gh:"
+
+[pager]
+    difftool = true
+[credential "https://github.com"]
+        helper =
+        helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+        helper =
+        helper = !gh auth git-credential
+[column]
+	ui = auto
+[branch]
+	sort = -committerdate
+[tag]
+	sort = version:refname
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+[commit]
+	verbose = true
+[credential "https://gitlab.com"]
+	helper = 
+	helper = !glab auth git-credential
+[blame]
+	ignoreRevsFile = .git-blame-ignore-revs

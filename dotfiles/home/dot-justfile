@@ -1,0 +1,9 @@
+set unstable
+
+[no-cd]
+cleanup:
+    find . -name "*Zone.Identifier" -type f -delete
+
+[no-cd]
+marimo:
+    uv run --no-project --with duckdb,marimo,pyarrow,polars --python 3.11.6  marimo edit  --no-token --headless dash.py

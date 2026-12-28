@@ -1,0 +1,102 @@
+# Global CLI tools managed by mise (migrated from ~/.config/binup/packages.json)
+# Registry/aqua tools use short names; tools outside the registry use github:owner/repo.
+
+[tool_alias]
+weave = "github:Ataraxy-Labs/weave"
+weave-driver = "github:Ataraxy-Labs/weave"
+cfl = "github:open-cli-collective/atlassian-cli"
+jtk = "github:open-cli-collective/atlassian-cli"
+
+[tools]
+# --- Core & Registry (aqua/core) ---
+agent-browser = "0.45.1"
+aichat = "0.30.0"
+ast-grep = "0.51.4"
+aube = "2.14.0"
+awscli = "2.44.8"
+aws-vault = "7.19.7"
+bat = "0.27.0"
+biome = "2.6.12"
+bottom = "0.16.1"
+broot = "1.63.0"
+btop = { version = "1.4.8", os = ["linux"] }
+bun = "1.5.0"
+caddy = "2.11.9"
+colima = "0.10.3"
+d2 = "0.12.1"
+dasel = "3.12.1"
+delta = "0.25.0"
+deno = "2.9.10"
+devspace = "6.3.21"
+difftastic = "0.72.0"
+docker-cli = "29.10.2"
+docker-compose = "5.8.1"
+dua = "3.2.0"
+duckdb = "2.0.1"
+e1s = "2.1.0"
+fd = "10.5.2"
+fx = "40.0.2"
+fzf = "0.77.0"
+gh = "2.108.0"
+glab = "1.141.0"
+glow = "3.1.0"
+gum = "2.0.2"
+herdr = "0.9.5"
+hunk = "0.26.0"
+hurl = "8.1.0"
+just = "1.60.0"
+k6 = "2.4.0"
+k9s = "0.60.0"
+lazygit = "0.69.0"
+nats-server = "2.15.4"
+node = "lts"
+pnpm = "12.31.0"
+process-compose = "1.130.0"
+rg = "16.0.0"
+sd = "1.1.0"
+starship = "1.28.1"
+television = "0.15.9"
+terraform = "1.17.3"
+typst = "0.15.1"
+uv = "0.14.0"
+viddy = "1.3.1"
+watchexec = "2.10.0"
+xc = "0.9.0"
+ytt = "0.56.0"
+zellij = "0.46.2"
+
+# --- GitHub Releases (not in registry, or specific upstream repo) ---
+"github:amir20/dtop" = "0.11.5"
+weave = { version = "0.7.1", matching = "weave-cli", bin = "weave" }
+weave-driver = { version = "0.7.1", matching = "weave-driver", bin = "weave-driver" }
+"github:cantino/mcfly" = { version = "0.9.4", os = ["linux"] }
+"github:charmbracelet/mods" = "1.8.1"
+"github:chronologos/lightjj" = "1.46.0"
+"github:docker/docker-credential-helpers" = { version = "0.9.14", matching = "docker-credential-pass", bin = "docker-credential-pass" }
+"github:EarthBuild/earthbuild" = "0.8.20"
+"github:faiscadev/fakecloud" = "0.52.0"
+"github:feldera/feldera" = "0.401.0"
+"github:getsentry/cli" = { version = "0.45.0", bin = "sentry" }
+"github:GreptimeTeam/greptimedb" = "1.3.3"
+"github:hindsightai/pg0" = "0.18.1"
+"github:Jguer/yay" = { version = "13.1.1", os = ["linux"] }
+"github:k1LoW/mo" = "1.8.2"
+"github:mfontanini/presenterm" = "0.16.1"
+"github:multiprocessio/dsq" = { version = "0.23.0", os = ["linux"] }
+"github:mutagen-io/mutagen-compose" = "0.18.1"
+"github:nats-io/natscli" = { version = "0.5.2", bin = "nats" }
+"github:ogham/exa" = { version = "0.10.1", os = ["linux"] }
+cfl = { version = "1.3.126", version_prefix = "cfl-v", matching = "cfl", bin = "cfl" }
+jtk = { version = "1.3.198", version_prefix = "jtk-v", matching = "jtk", bin = "jtk" }
+"github:oxyno-zeta/s3-proxy" = "5.3.0"
+"github:raaymax/lazytail" = "0.10.0"
+"github:runmedev/runme" = "3.17.8"
+"github:Schniz/fnm" = "1.39.0"
+"github:sigoden/dufs" = "0.49.0"
+"github:sosedoff/pgweb" = "0.17.0"
+"github:steveyegge/beads" = "1.4.2"
+"github:xerj-org/xerj" = "1.0.0-rc.107"
+"github:zzet/gortex" = "0.64.15"
+
+# --- npm CLIs (migrated from Brewfile) ---
+"npm:@earendil-works/pi-coding-agent" = "latest"

@@ -1,0 +1,22 @@
+{
+  "lastChangelogVersion": "1.6.0",
+  "theme": "catppuccin-latte/catppuccin-mocha",
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-6.1-sol",
+  "defaultThinkingLevel": "low",
+  "packages": [
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:@juicesharp/rpiv-btw",
+    "npm:pi-better-openai",
+    "npm:pi-codex-search",
+    "npm:pi-web-access"
+  ],
+  "enabledModels": [
+    "openai/*"
+  ],
+  "deviceId": "9bab01dc-2738-4263-bf8e-6dd25d1d17dd",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+  }
+}

@@ -1,0 +1,5 @@
+git:
+  diffRenderers:
+    - command: delta --light --paging=never --true-color=always
+    - command: difft --color=always
+      type: extDiff

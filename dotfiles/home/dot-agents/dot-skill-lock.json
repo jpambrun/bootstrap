@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "skills": {
+    "agent-browser": {
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "skillFolderHash": "82def67855a0d2aad7794207951820fa5422fdb0",
+      "installedAt": "2026-10-28T12:49:27.430Z",
+      "updatedAt": "2026-10-28T12:49:27.430Z"
+    }
+  },
+  "dismissed": {}
+}

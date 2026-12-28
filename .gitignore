@@ -1,0 +1,4 @@
+# Local machine overrides (never committed)
+mise.local.toml
+conf.d/*.local.toml
+.DS_Store

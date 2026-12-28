@@ -1,0 +1,23 @@
+[profile dev]
+credential_process = secretd aws credentials dev
+region = us-east-2
+
+[profile staging]
+credential_process = secretd aws credentials staging
+region = us-east-2
+
+[profile preprod]
+credential_process = secretd aws credentials preprod
+region = us-east-2
+
+[profile prod]
+credential_process = secretd aws credentials prod
+region = us-east-2
+
+[profile root]
+credential_process = secretd aws credentials root
+region = us-east-2
+
+[profile infra]
+credential_process = secretd aws credentials infra
+region = us-east-2

@@ -1,0 +1,39 @@
+[username]
+disabled = true
+
+[hostname]
+format =  "on [$hostname](bold red) "
+
+[directory]
+truncation_length = 8
+truncation_symbol = "…/"
+
+[gcloud]
+symbol = ''
+format = 'using [$symbol@$domain(\($project\))]($style) '
+
+[nodejs]
+disabled = true
+
+[python]
+disabled = true
+
+[package]
+disabled = true
+
+[git_branch]
+symbol = ''
+
+[scala]
+disabled = true
+
+[kubernetes]
+format = 'on [⛵$context \($namespace\)](dimmed green) '
+disabled = true
+
+[aws]
+[aws.region_aliases]
+us-east-1 = 'e1'
+us-east-2 = 'e2'
+us-west-1 = 'w1'
+us-west-2 = 'w2'

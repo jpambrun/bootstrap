@@ -1,0 +1,120 @@
+# Dotfiles managed via `mise dot` (migrated from chezmoi)
+
+[dotfile_groups.home]
+root = "home"
+target = "~"
+mode = "symlink-each"
+dot_prefix = true
+
+# --- macOS-only dotfiles ---
+[dotfiles."macos-linearmouse"]
+source = "../dotfiles/macos/dot-config/linearmouse/linearmouse.json"
+mode = "symlink"
+variants = [
+  { os = "macos", target = "~/.config/linearmouse/linearmouse.json" },
+]
+
+# --- Linux-only desktop dotfiles ---
+[dotfiles."linux-dunst"]
+source = "../dotfiles/linux/dot-config/dunst"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/dunst" }]
+
+[dotfiles."linux-i3"]
+source = "../dotfiles/linux/dot-config/i3"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/i3" }]
+
+[dotfiles."linux-mako"]
+source = "../dotfiles/linux/dot-config/mako"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/mako" }]
+
+[dotfiles."linux-picom"]
+source = "../dotfiles/linux/dot-config/picom"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/picom" }]
+
+[dotfiles."linux-rofi"]
+source = "../dotfiles/linux/dot-config/rofi"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/rofi" }]
+
+[dotfiles."linux-sway"]
+source = "../dotfiles/linux/dot-config/sway"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/sway" }]
+
+[dotfiles."linux-swaylock"]
+source = "../dotfiles/linux/dot-config/swaylock"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/swaylock" }]
+
+[dotfiles."linux-waybar"]
+source = "../dotfiles/linux/dot-config/waybar"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/waybar" }]
+
+[dotfiles."linux-wofi"]
+source = "../dotfiles/linux/dot-config/wofi"
+mode = "symlink-each"
+variants = [{ os = "linux", target = "~/.config/wofi" }]
+
+# --- Private files (copied with 0600 permissions) ---
+[dotfiles."~/.aws/config"]
+source = "../dotfiles/private/aws/config"
+mode = "copy"
+permissions = "0600"
+
+[dotfiles."~/.config/gh/config.yml"]
+source = "../dotfiles/private/gh/config.yml"
+mode = "copy"
+permissions = "0600"
+
+[dotfiles."~/.config/atlassian-cli/config.yml"]
+source = "../dotfiles/private/atlassian-cli/config.yml"
+mode = "copy"
+permissions = "0600"
+
+[dotfiles."~/.config/k9s/aliases.yaml"]
+source = "../dotfiles/private/k9s/aliases.yaml"
+mode = "copy"
+permissions = "0600"
+
+[dotfiles."~/.config/zed/settings.json"]
+source = "../dotfiles/private/zed/settings.json"
+mode = "copy"
+permissions = "0600"
+
+[dotfiles."~/.gnupg/gpg-agent.conf"]
+source = "../dotfiles/private/gnupg/gpg-agent.conf"
+mode = "copy"
+permissions = "0600"
+
+[dotfiles."~/.ssh/config"]
+source = "../dotfiles/private/ssh/config"
+mode = "copy"
+permissions = "0600"
+
+# --- Templates (Tera) ---
+[dotfiles."~/.config/k9s/config.yaml"]
+source = "../dotfiles/templates/k9s-config.yaml.tera"
+mode = "template"
+permissions = "0600"
+
+# --- Cross-tool symlinks ---
+[dotfiles."~/.codex/AGENTS.md"]
+source = "../dotfiles/home/dot-config/agents/AGENTS.md"
+mode = "symlink"
+
+[dotfiles."~/.pi/agent/AGENTS.md"]
+source = "../dotfiles/home/dot-config/agents/AGENTS.md"
+mode = "symlink"
+
+[dotfiles."~/bin/aws-pass-add"]
+source = "../dotfiles/home/bin/aws-pass-add.ts"
+mode = "symlink"
+
+[dotfiles."~/bin/aws-pass-credential"]
+source = "../dotfiles/home/bin/aws-pass-credential.ts"
+mode = "symlink"

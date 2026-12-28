@@ -1,0 +1,23 @@
+font=Overpass 10
+width=340
+height=300
+max-visible=5
+anchor=bottom-right
+outer-margin=0,30,64,0
+margin=8
+padding=10
+border-size=1
+border-color=#b4befe
+border-radius=8
+background-color=#11111b
+text-color=#cdd6f4
+icons=1
+max-icon-size=36
+default-timeout=5000
+ignore-timeout=0
+markup=1
+format=<b>%s</b>\n%b
+
+[urgency=critical]
+border-color=#f38ba8
+default-timeout=120000
