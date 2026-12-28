@@ -73,7 +73,7 @@ ytt = "0.56.0"
 zellij = "0.46.2"
 
 # --- GitHub Releases (not in registry, or specific upstream repo) ---
-"github:aeroxy/ast-bro" = "4.13.0"
+"github:aeroxy/ast-bro" = { version = "4.13.0", os = ["macos"] }
 "github:amir20/dtop" = "0.11.5"
 weave = { version = "0.7.1", matching = "weave-cli", bin = "weave" }
 weave-driver = { version = "0.7.1", matching = "weave-driver", bin = "weave-driver" }
