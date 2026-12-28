@@ -9,11 +9,13 @@
 # macOS-only system packages & native daemons/libraries
 "brew:bash" = { version = "latest", os = "macos" }
 "brew:btop" = { version = "latest", os = "macos" }
+"brew:docker-buildx" = { version = "latest", os = "macos" }
 "brew:git" = { version = "latest", os = "macos" }
 "brew:gnupg" = { version = "latest", os = "macos" }
 "brew:mcfly" = { version = "latest", os = "macos" }
 "brew:pass" = { version = "latest", os = "macos" }
 "brew:pinentry-mac" = { version = "latest", os = "macos" }
+"brew:rustup" = { version = "latest", os = "macos" }
 
 # macOS desktop apps & plugins (Homebrew casks)
 "brew-cask:anomalyco/tap/hex" = { version = "latest", os = "macos" }
