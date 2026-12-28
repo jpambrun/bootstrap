@@ -1,0 +1,94 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+usage() {
+  cat <<'EOF'
+Usage: pup [options] [tool...]
+
+Upgrade all global mise tools (aqua, github, core, npm, etc.) and bootstrap
+system packages (brew, brew-cask, etc.) to their latest versions.
+
+Options:
+  -n, --dry-run      Show what would be upgraded without making changes
+  -i, --interactive  Choose which mise tools to upgrade interactively
+  -h, --help         Show this help message
+EOF
+}
+
+dry_run=false
+interactive=false
+tools=()
+
+while (($# > 0)); do
+  case "$1" in
+    -n|--dry-run)
+      dry_run=true
+      ;;
+    -i|--interactive)
+      interactive=true
+      ;;
+    -h|--help)
+      usage
+      exit 0
+      ;;
+    --)
+      shift
+      tools+=("$@")
+      break
+      ;;
+    -*)
+      echo "pup: unknown option: $1" >&2
+      usage >&2
+      exit 2
+      ;;
+    *)
+      tools+=("$1")
+      ;;
+  esac
+  shift
+done
+
+export PATH="$HOME/.local/share/mise/shims:$PATH"
+
+# Avoid GitHub's 60 req/hr unauthenticated rate limit across github: tools.
+if [[ -z "${MISE_GITHUB_TOKEN:-}" && -z "${GITHUB_TOKEN:-}" ]] && command -v gh >/dev/null 2>&1; then
+  if token="$(gh auth token 2>/dev/null)" && [[ -n "$token" ]]; then
+    export MISE_GITHUB_TOKEN="$token"
+  fi
+fi
+
+# 1. Upgrade global mise tools (aqua, github, core, npm, etc.) and bump pins in ~/.config/mise/conf.d/20-tools.toml.
+tool_flags=(--global --bump)
+$dry_run && tool_flags+=(--dry-run)
+$interactive && tool_flags+=(--interactive)
+if ! $dry_run && ! $interactive; then
+  tool_flags+=(--yes)
+fi
+
+echo "==> Upgrading mise tools"
+if ((${#tools[@]} > 0)); then
+  mise upgrade "${tool_flags[@]}" "${tools[@]}"
+else
+  mise upgrade "${tool_flags[@]}"
+fi
+
+# 2. Upgrade bootstrap system packages (brew, brew-cask, etc.) when no specific tools were passed.
+if ((${#tools[@]} == 0)); then
+  pkg_flags=()
+  $dry_run && pkg_flags+=(--dry-run)
+  ! $dry_run && pkg_flags+=(--yes)
+
+  echo ""
+  echo "==> Upgrading bootstrap packages"
+  mise bootstrap packages upgrade "${pkg_flags[@]}"
+fi
+
+# 3. Show any bumped config changes in ~/.config/mise.
+if ! $dry_run && [[ -d "$HOME/.config/mise/.git" ]]; then
+  changes="$(git -C "$HOME/.config/mise" status --short)"
+  if [[ -n "$changes" ]]; then
+    echo ""
+    echo "==> Changes in ~/.config/mise (commit & push when ready):"
+    git -C "$HOME/.config/mise" diff --stat
+  fi
+fi
